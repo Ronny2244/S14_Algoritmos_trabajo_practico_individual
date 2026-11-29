@@ -1,0 +1,33 @@
+<script>
+// Inicio del algoritmo
+let numero = 2, divisor = 1, suma = 0, cantidad = 0;
+
+// Buscar los 4 primeros numeros perfectos
+while (cantidad < 4)
+{
+    suma = 0;
+    divisor = 1;
+
+    // Buscar los divisores del numero
+    while (divisor < numero)
+    {
+        if (numero % divisor == 0)
+        {
+            suma = suma + divisor;
+        }
+
+        divisor++;
+    }
+
+    // Comprobar si es un numero perfecto
+    if (suma == numero)
+    {
+        document.write(numero + " es un numero perfecto.<br>");
+        cantidad++;
+    }
+
+    numero++;
+}
+
+// Fin del algoritmo
+</script>
